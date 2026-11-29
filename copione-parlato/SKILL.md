@@ -15,10 +15,19 @@ Obiettivo di Davide (29 nov 2026): testi **suoi**, parlati, che la gente **salva
 2. Se è un reel già impostato, leggi `copione_*.txt` e `caption_*.txt` della cartella. Se il reel è già girato, parti da quello che si sente davvero nel video, non dal testo scritto.
 3. **Etichetta in testa: FUNNEL e TIPO.**
    - Funnel: TOFU 60% (crescita, universale), MOFU 30% (fidelizzare), BOFU 10% (autorevolezza e vendita). Lo decide **cosa dici**, non il formato. Test TOFU: lo ascolterebbe anche chi non fa boxe?
-   - Tipo (uno dei quattro): situazionale · micro-problema · check-list/tutorial · impersonificazione. Dettaglio in `memoria/wiki/contenuti-funnel.md`. Non è obbligato a essere TOFU, ma deve far dire «ha senso».
+   - Tipo (uno dei quattro): situazionale · micro-problema · check-list/tutorial · impersonificazione. Dettaglio in `memoria/wiki/contenuti-funnel.md`. Non è obbligato a essere TOFU, ma deve far dire «ha senso». I reel sull'integrità con il prezzo pagato sono MOFU/BOFU (l'integrità è «il risultato che si compra»).
+
+## L'arco di Davide: dal problema al prezzo che compra l'integrità
+Come Davide vuole far evolvere un tema (29 nov 2026), nei reel **MOFU e BOFU** sul filo dell'integrità. I passi sono cinque, nell'ordine:
+1. **Il problema.** Parte da una situazione che il pubblico vive (invidia, scuse, paura, fretta), detta in «tu». Lo dice il gancio.
+2. **Il ring.** Lì quel problema non ha spazio, e si spiega perché (sul ring ti vedi davvero, non hai nessuno da guardare né da incolpare).
+3. **Il prezzo, che si vede.** Questo sport ti fa pagare, ed è evidente: il volto che si deforma, i segni sul corpo. È la prova concreta, non un'affermazione.
+4. **Con quel prezzo compri l'integrità.** Ti rende intero (una persona sola); il problema del punto 1 non ti appartiene più. Poi «non è arroganza».
+5. **Un passo** per chi è ancora dentro il problema (si può mettere sul cartello finale).
+Nei **TOFU** basta il punto 1 con una scoperta (senza il prezzo). Paletti: il prezzo è **un fatto, non un invito a farsi male** (niente «no pain no gain», vedi il paletto in `cammino-guerriero.md`); serve un ancoraggio più duro del solito; detto in «tu», senza dettagli clinici e senza fatti su Davide che non stanno in `scheda-davide-per-le-lezioni.md`. Il cuore di tutto: **il sacrificio è il modo in cui si compra l'integrità**.
 
 ## Come si scrive
-1. **Un solo bisogno, una sola frase che lo dice.** Il gancio parla di chi guarda, si capisce senza audio, dura meno di 5-10 secondi.
+1. **Parti dal problema** (punto 1 dell'arco): un solo bisogno, una sola frase che lo dice. Il gancio parla di chi guarda, si capisce senza audio, dura meno di 5-10 secondi.
 2. **La spiegazione prima dell'effetto.** Ogni passaggio risponde a «perché?». Se un legame tra due frasi non si capisce (come «il ring non lascia questo spazio» senza dire quale), si scrive il pezzo mancante.
 3. **Il passo pratico (obbligatorio).** Il reel lascia **una cosa da fare in meno di dieci secondi**, nella forma «quando succede X, fai Y», che è il se-allora di Davide. È il pezzo che fa salvare («me lo rivedo») e condividere («lo mando a lui»). Deve risolvere la situazione del reel, non solo dire «non devi più…». Costruiscilo con i suoi strumenti (le prove, il lunedì, il minimo, nome-segnale-azione). Una promessa («ti aiuto a…») non vale: il passo sta dentro il video.
 4. **Tono:** profondo, epico, che spiega. Fatto concreto → spiegazione → una frase alta per punto-chiave. Impersonale e senza vanto. Volume secondo il pilastro (vedi `voce-di-davide.md` §1).
