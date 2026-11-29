@@ -24,13 +24,13 @@ Obiettivo di Davide (29 nov 2026): testi **suoi**, parlati, che la gente **salva
 4. **Tono:** profondo, epico, che spiega. Fatto concreto → spiegazione → una frase alta per punto-chiave. Impersonale e senza vanto. Volume secondo il pilastro (vedi `voce-di-davide.md` §1).
 5. **Il test dell'amico**, frase per frase: «lo direi a un amico, così?» Una idea per frase. Parole sue dove esistono (§3 della pagina voce). Mai spiegare con un sinonimo una parola che è già sua.
 6. **Fatti su Davide solo da fonte** (`scheda-davide-per-le-lezioni.md`, `identity.md`). Altrimenti `[DA DAVIDE]` e si chiede, mai inventare.
-7. **Durata:** 146 parole al minuto, 50-60 secondi al massimo.
+7. **Durata: 30 secondi, mai fuori da 15-45** (Davide, 29 nov 2026). A 146 parole al minuto sono ~75 parole per 30 secondi, 110 al massimo. Le parole da dire sono gancio + struttura; la CTA e il passo pratico possono stare a schermo (cartello finale) e in caption senza pesare sulla voce. Si controlla con `python3 script/controlla_parole_copione.py --durata "<cartella>"`. Se sfora si taglia senza perdere la sua struttura; quello che si toglie dalla voce va in caption e si scrive nel riquadro NON DA DIRE.
 
 ## La chiusura
 È un **controllo**, non un testo: a chi parlo, una prova, un motivo per agire adesso, cosa faccio. Le risposte stanno già nel testo (a chi parlo nel gancio, la prova nel fatto, il motivo e il passo nel finale). **Non si scrivono mai come etichette da dire.** Nel copione le quattro righe vanno nel riquadro `NON DA DIRE:`. «Segui il metodo» sta nella firma della caption.
 
 ## Prima di consegnare
-1. `python3 script/controlla_parole_copione.py "<cartella del reel>"` → niente nella lista «Da evitare» (le «Da valutare» si guardano a occhio).
+1. `python3 script/controlla_parole_copione.py --durata "<cartella del reel>"` → niente nella lista «Da evitare» (le «Da valutare» si guardano a occhio) e durata tra 15 e 45 secondi.
 2. Passa il testo dalla lista in `memoria/wiki/fratture-del-video.md`.
 3. Copione e caption dicono le stesse cose. Caption: struttura e firma da `caption-reel.md` e `firma-caption-reel`; hashtag al massimo 5.
 4. Scrivi `copione_<titolo>.txt` con le intestazioni GANCIO / PRIMA IMMAGINE / STRUTTURA / FINALE / CALL TO ACTION / NON DA DIRE / NOTA. Poi `python3 script/copione_reel_pdf.py "<cartella>" --force` e guarda il PDF. La caption resta solo txt.
