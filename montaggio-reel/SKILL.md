@@ -23,6 +23,14 @@ Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, c
 6. **Effetti e mix**: `fase7-sfx.py` (effetti da zero), `fase8-mix.py` (voce, effetti, eventuale musica, −14 LUFS).
 7. **Testi** (`consegna/testi.md`) con affermazioni presenti nella trascrizione, nessuna pubblicazione.
 
+## Grafiche e revisioni (tre regole dal metodo di Lorenzo Cannas, ok di Davide il 2 dic 2026)
+Si aggiungono ai prompt di GabrySolution, che restano intatti. Metodo completo: `prompt/video-animato-da-voce.md`.
+1. **Tre proposte per ogni grafica, A, B e C** (al posto della singola idea del punto B1). Per ognuna: cosa si vede, cosa si muove, su quale parola succede, come entra e come esce. Una grafica alla volta, e si costruisce solo quella scelta. Le tre devono essere davvero diverse.
+2. **Una sola cosa da leggere per volta.** In ogni istante c'è un elemento principale; il resto sta dietro (più piccolo, più tenue, o entra dopo). Si controlla sui fotogrammi.
+3. **Revisioni: cosa si vede + come si chiama + quanto + perché.** Davide può dire la nota come gli viene: la traduci tu in questa forma (sincronizzazione, entrate sfalsate, easing, sosta, zona sicura, match cut), con la misura in fotogrammi, e la applichi. Più note insieme si fanno tutte, elencate una per riga.
+
+Se una regola di Cannas contrasta con la scheda di stile (per esempio il leggero rimbalzo in entrata), vince la scheda di stile.
+
 ## Trappole già incontrate (non rifarle)
 - `ffmpeg` standard non ha i filtri `ass`, `zscale`, `tonemap`, `arnndn`: usa `ffmpeg-full`. L'opzione per i grafi da file è `-/filter_complex file`, non `-filter_complex_script`.
 - Con `-ss` prima di `-i` il filtro `subtitles` sbaglia i tempi: cerca dopo l'input.
