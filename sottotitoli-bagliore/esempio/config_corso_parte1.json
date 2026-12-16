@@ -1,0 +1,182 @@
+{
+ "W": 1440,
+ "H": 2560,
+ "gruppi": [
+  [
+   "Puoi",
+   "uccidere",
+   0.11,
+   1.13,
+   true
+  ],
+  [
+   "tutti nella",
+   "stanza",
+   1.13,
+   2.89,
+   false
+  ],
+  [
+   "ma hai",
+   "paura",
+   2.89,
+   3.69,
+   true
+  ],
+  [
+   "e",
+   "ansia",
+   3.69,
+   4.36,
+   false
+  ],
+  [
+   "di",
+   "loro",
+   4.36,
+   4.78,
+   false
+  ],
+  [
+   "Come la",
+   "chiami",
+   4.78,
+   5.49,
+   false
+  ],
+  [
+   "questa",
+   "cosa?",
+   5.49,
+   6.28,
+   false
+  ],
+  [
+   "Le",
+   "mani",
+   6.28,
+   6.8,
+   true
+  ],
+  [
+   "le hai e",
+   "sai",
+   6.8,
+   7.53,
+   false
+  ],
+  [
+   "quanto fanno",
+   "male",
+   7.53,
+   8.92,
+   true
+  ],
+  [
+   "ma non le",
+   "usi",
+   8.92,
+   9.84,
+   false
+  ],
+  [
+   "Per",
+   "rispetto",
+   9.84,
+   10.54,
+   false
+  ],
+  [
+   "o per",
+   "paura",
+   10.54,
+   11.24,
+   false
+  ],
+  [
+   "di cosa",
+   "potresti",
+   11.24,
+   11.99,
+   false
+  ],
+  [
+   "",
+   "fare?",
+   11.99,
+   12.5,
+   false
+  ],
+  [
+   "La",
+   "debolezza",
+   12.5,
+   13.22,
+   true
+  ],
+  [
+   "non è nelle",
+   "mani",
+   13.22,
+   14.33,
+   true
+  ],
+  [
+   "è",
+   "dentro",
+   14.33,
+   15.1,
+   false
+  ],
+  [
+   "è una",
+   "bontà",
+   15.1,
+   15.94,
+   true
+  ],
+  [
+   "Ti è mai",
+   "capitato",
+   15.94,
+   16.97,
+   false
+  ],
+  [
+   "di essere più",
+   "forte",
+   16.97,
+   18.22,
+   true
+  ],
+  [
+   "della",
+   "cosa",
+   18.22,
+   18.87,
+   false
+  ],
+  [
+   "che ti faceva",
+   "paura?",
+   18.87,
+   20.0667,
+   true
+  ]
+ ],
+ "font_rossi": [
+  "Road Rage",
+  "DeathRattle BB"
+ ],
+ "font_bianco": "Coolvetica",
+ "riga_bianca": 150,
+ "frase_bianca": 180,
+ "y_chiave": 1880,
+ "y_riga": 1710,
+ "y_frase": 1800,
+ "max_w": 767,
+ "max_h": 323,
+ "gap_max": 35,
+ "luce_ritardo": 0.1,
+ "luce_durata": 0.6
+}

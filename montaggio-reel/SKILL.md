@@ -23,6 +23,8 @@ Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, c
 6. **Effetti e mix**: `fase7-sfx.py` (effetti da zero), `fase8-mix.py` (voce, effetti, eventuale musica, −14 LUFS).
 7. **Testi** (`consegna/testi.md`) con affermazioni presenti nella trascrizione, nessuna pubblicazione.
 
+**Sottotitoli con parola rossa che brilla** (stile reference Pinterest, video del corso): skill `sottotitoli-bagliore`.
+
 ## Grafiche e revisioni (tre regole dal metodo di Lorenzo Cannas, ok di Davide il 2 dic 2026)
 Si aggiungono ai prompt di GabrySolution, che restano intatti. Metodo completo: `prompt/video-animato-da-voce.md`.
 1. **Tre proposte per ogni grafica, A, B e C** (al posto della singola idea del punto B1). Per ognuna: cosa si vede, cosa si muove, su quale parola succede, come entra e come esce. Una grafica alla volta, e si costruisce solo quella scelta. Le tre devono essere davvero diverse.
