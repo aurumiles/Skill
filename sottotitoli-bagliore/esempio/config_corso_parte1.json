@@ -14,7 +14,7 @@
    "stanza",
    1.13,
    2.89,
-   false
+   true
   ],
   [
    "ma hai",
@@ -28,7 +28,7 @@
    "ansia",
    3.69,
    4.36,
-   false
+   true
   ],
   [
    "di",
@@ -42,7 +42,7 @@
    "chiami",
    4.78,
    5.49,
-   false
+   true
   ],
   [
    "questa",
@@ -84,14 +84,14 @@
    "rispetto",
    9.84,
    10.54,
-   false
+   true
   ],
   [
    "o per",
    "paura",
    10.54,
    11.24,
-   false
+   true
   ],
   [
    "di cosa",
@@ -105,7 +105,7 @@
    "fare?",
    11.99,
    12.5,
-   false
+   true
   ],
   [
    "La",
@@ -126,7 +126,7 @@
    "dentro",
    14.33,
    15.1,
-   false
+   true
   ],
   [
    "è una",
