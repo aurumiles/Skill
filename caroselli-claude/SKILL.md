@@ -56,6 +56,18 @@ Nessuno spiega le slide: non c'è una persona che parla, come nelle lezioni del 
 - **Testo alternativo per l'accessibilità**: file `accessibilita_<titolo>.txt` con una descrizione per ogni slide, scritta per chi non vede (colori, immagini, ogni testo riportato per intero, grafici e icone descritti), sotto i 420 caratteri ciascuna, da copiare nel campo «Testo alternativo» di ogni immagine. Instagram oggi accetta fino a circa 1.000 caratteri (l'indicazione storica era 100).
 - **Cartella:** il carosello nasce in `Caroselli elaborati/AAMMGG_Titolo/`; quando Davide lo pubblica si sposta in `Caroselli pubblicati/` e il nome prende **la data di pubblicazione**. Aggiorna `OUT` dello script (`script/carosello_NN.py`), il backlog e `log.md`. (Per i caroselli non esiste una cartella «fatti»: l'equivalente di `Reel fatti/` è `Caroselli pubblicati/`.)
 
+## Tre regole di struttura prese da `ig-carousel-testo` (aggiunte il 19 dic 2026)
+
+Davide ha deciso (19 dic 2026) che `caroselli-claude` è l'unica skill per i caroselli. Dalla skill `ig-carousel-testo` (pacchetto `instagram-agent`, Jake Schincariol, MIT) si sono prese solo queste tre idee, che mancavano. Sono indicazioni di scrittura: non cambiano il design del kit.
+
+1. **Copertina leggibile in miniatura.** Il titolo punta a **6 parole o meno** e si deve leggere nella griglia del profilo, quando l'immagine è piccola. Se la domanda è più lunga, la parte oltre le 6 parole va nella riga sotto, in corsivo, come già fa «non è stanchezza.» nel #7. Il testo sta nella zona centrale e lontano dai bordi: almeno ~120 px su ogni lato, perché la griglia ritaglia il 4:5 in un rettangolo più stretto e il ritaglio può cambiare. Controllalo sul PNG finale, nella miniatura del `contact_sheet`.
+2. **La slide 2 è una seconda copertina.** Instagram può mostrare di nuovo il carosello partendo da una slide successiva a chi non ha interagito la prima volta. Quindi la slide 2 regge da sola e dice **perché conta** in una frase (la posta in gioco), non introduce l'argomento. È la regola «ogni slide si legge da sola», applicata alla slide che conta di più dopo la copertina.
+3. **La slide riassuntiva è quella che si salva e si manda.** Prima della chiusura (CTA) c'è sempre una slide «IN SINTESI» con tutti i punti in ordine, leggibile da sola, senza contesto: è quella che le persone fotografano e mandano, e le condivisioni sono il segnale più forte. Si scrive pensando a chi la riceve in un messaggio senza aver visto il resto.
+
+## Metadati dei file (verificato il 19 dic 2026)
+
+I PNG fatti con questa skill non portano nessun marcatore di contenuto AI (nessun C2PA, nessun flag IPTC). I PNG esportati da Canva per i caroselli del 21 set e del 2 ott contengono invece `ContainsAiGeneratedContent: Yes`, l'IPTC `compositeWithTrainedAlgorithmicMedia` e le firme C2PA. Meta ha dichiarato di leggere questi marcatori standard per l'etichetta «Info AI» (se un post l'abbia davvero ricevuta si vede solo da Instagram, non dai file). Per questo, prima di pubblicare un carosello passato da Canva o con immagini generate da un'AI, si controllano i metadati dei file finali: non ho verificato cosa scrivano gli altri strumenti, solo quanto sopra.
+
 ## Lingua (regola di Davide, 21 ott 2026)
 Mai «a tutta» o altre frasi gergali incomplete nelle slide, nei caroselli e nelle caption: scrivere «al massimo», «alla massima velocità». Controllare prima di consegnare. Vedi `memoria/wiki/italiano-corretto-no-a-tutta.md`.
 
