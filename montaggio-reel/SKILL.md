@@ -23,7 +23,7 @@ Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, c
 6. **Effetti e mix**: `fase7-sfx.py` (effetti da zero), `fase8-mix.py` (voce, effetti, eventuale musica, −14 LUFS).
 7. **Testi** (`consegna/testi.md`) con affermazioni presenti nella trascrizione, nessuna pubblicazione.
 
-**Sottotitoli con parola rossa che brilla** (stile reference Pinterest, video del corso): skill `sottotitoli-bagliore`.
+**Stili di sottotitoli salvati** (`tre-voci`, `bagliore`): skill `sottotitoli`, si sceglie per nome.
 
 ## Grafiche e revisioni (tre regole dal metodo di Lorenzo Cannas, ok di Davide il 2 dic 2026)
 Si aggiungono ai prompt di GabrySolution, che restano intatti. Metodo completo: `prompt/video-animato-da-voce.md`.
