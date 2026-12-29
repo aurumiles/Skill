@@ -1,6 +1,6 @@
 ---
 name: montaggio-reel
-description: MONTAGGIO REEL — Monta un reel di @aurumiles dal girato col telefono al file finale (tagli, zoom sul viso, sottotitoli oro/bianco, B-roll da Pexels, grafiche animate, effetti sonori, mix) nello stile di Davide. Usala quando Davide dice «monta questo reel», «usa il prompt di montaggio del corso» o mette un video nella cartella `Video e editing`. I gusti stanno in `memoria/wiki/stile-montaggio-reel.md`: leggili sempre prima, non stanno qui.
+description: MONTAGGIO REEL — Monta un reel di @aurumiles dal girato col telefono al file finale (tagli, zoom sul viso, sottotitoli nello stile scelto (skill `sottotitoli`), B-roll da Pexels, grafiche animate, effetti sonori, mix) nello stile di Davide. Usala quando Davide dice «monta questo reel», «usa il prompt di montaggio del corso» o mette un video nella cartella `Video e editing`. I gusti stanno in `memoria/wiki/stile-montaggio-reel.md`: leggili sempre prima, non stanno qui.
 ---
 
 # Montaggio reel
@@ -18,7 +18,7 @@ Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, c
 1. **Strumenti**: `ffmpeg-full` (`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`), whisper.cpp con modello `large-v3-turbo`, RNNoise `sh.rnnn`, OpenCV, `playwright-core` con il Chrome già installato. Dire cosa pesano e aspettare l'ok prima di installare o scaricare.
 2. **Trascrizione per blocchi** (`trascrivi-segmenti.py`): silenzi con `silencedetect`, ogni blocco di parlato trascritto da solo. Tabella dei tagli da far approvare.
 3. **Video**: viso con Vision (`viso.swift`), tagli e zoom (`fase1-video.py`). **Audio**: `fase2-audio.py`.
-4. **Sottotitoli**: `fase3-sottotitoli.py` (gruppi scritti a mano: la parola chiave è l'ultima), `fase4-ass.py` e, con le scene a tutto schermo, `fase4b-ass-v3.py`.
+4. **Sottotitoli**: prima scegli lo stile con la skill `sottotitoli` (con `tre-voci` zoom, sottotitoli e audio si fanno insieme con `script/montaggio-reel/tre-voci/monta.py`). Per il vecchio stile oro/bianco: `fase3-sottotitoli.py` (gruppi scritti a mano: la parola chiave è l'ultima), `fase4-ass.py` e, con le scene a tutto schermo, `fase4b-ass-v3.py`.
 5. **B-roll**: `fase5-broll.py`. **Grafiche**: `grafiche/gancio.html`, `grafiche/scene.html` con `render-*.mjs`, `mask.swift` per il ritaglio della persona; composizione con `fase6-grafiche.py`.
 6. **Effetti e mix**: `fase7-sfx.py` (effetti da zero), `fase8-mix.py` (voce, effetti, eventuale musica, −14 LUFS).
 7. **Testi** (`consegna/testi.md`) con affermazioni presenti nella trascrizione, nessuna pubblicazione.

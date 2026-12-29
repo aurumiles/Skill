@@ -8,9 +8,9 @@ Uso come modulo:  carica('frasi.json', W, H, hdr=True);  buf = sovrapponi(buf, t
 """
 import json,os,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-L=os.path.expanduser('~/Library/Fonts/')
-ITAL=os.path.expanduser('~/montaggio-strumenti/font/instrument_serif/InstrumentSerif-Italic.ttf')
-COOL=L+'Coolvetica Rg.otf'; LIGHT=L+'NEXT ART_Light.otf'; HEAVY=L+'NEXT ART_Heavy.otf'
+D=os.path.expanduser('~/montaggio-strumenti/font/')   # una cartella per font, con la sua licenza
+ITAL=D+'instrument_serif/InstrumentSerif-Italic.ttf'
+COOL=D+'coolvetica/Coolvetica Rg.otf'; LIGHT=D+'next_art/NEXT ART_Light.otf'; HEAVY=D+'next_art/NEXT ART_Heavy.otf'
 WHITE=(255,255,255); Y=(255,226,46); GL=(255,196,0)
 GAP=10   # spazio riga sottile -> maiuscole pesanti (su 1440)
 W,H,K,HDR=2160,3840,1.5,True

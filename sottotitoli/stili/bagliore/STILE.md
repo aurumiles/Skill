@@ -1,9 +1,6 @@
----
-name: sottotitoli-bagliore
-description: SOTTOTITOLI ROSSI CON BAGLIORE — Genera i sottotitoli «riga bianca + parola chiave rossa che brilla» (stile reference Pinterest 753438212701653184) per i video di @aurumiles: font Coolvetica bianco, parole rosse in Road Rage / DeathRattle BB alternati, alone morbido e luce che passa sulla parola, rosso solo sulle parole importanti. Usala quando Davide chiede sottotitoli con l'effetto bagliore, «come la reference», o per il video «Video per montaggio» (corso GabrySolution parte 1). Si affianca a `montaggio-reel` (che ha il metodo generale); qui sta solo questo stile di sottotitoli.
----
+# Stile «bagliore»: sottotitoli rossi con luce che passa
 
-# Sottotitoli rossi con bagliore
+I file citati (`genera_sottotitoli.py`, `esempio/`) stanno in questa cartella.
 
 Definizione approvata da Davide il 16 dic 2026 (video «Video per montaggio», parte 1). Genera un file `.ass` da bruciare con `ffmpeg-full` (`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`, filtro `subtitles=`). I gusti di Davide si cambiano nel `config.json`, non nel codice.
 
@@ -31,7 +28,7 @@ Definizione approvata da Davide il 16 dic 2026 (video «Video per montaggio», p
 - Il test della luce nei fotogrammi fermi può non mostrarla (è breve): guarda un fotogramma intorno a 0,25–0,45 s dopo l'inizio del gruppo.
 
 ## Licenze (da ricordare a Davide, scelta sua)
-- **Coolvetica**: libero per video. **DeathRattle BB** (Blambot): gratuito solo per fumetti indipendenti e uso non-profit; per uso commerciale non-fumetto serve licenza. **Road Rage**: nessun file di licenza nella cartella, da verificare. I file originali sono in `~/montaggio-strumenti/font/<nome>/`, installati in `~/Library/Fonts`. Davide ha già deciso (4 dic) di usare font «solo uso personale» sotto la sua responsabilità: non richiederlo a ogni video, ma citare queste due al primo uso pubblico.
+- **Coolvetica**: libero per video. **DeathRattle BB** (Blambot): gratuito solo per fumetti indipendenti e uso non-profit; per uso commerciale non-fumetto serve licenza. **Road Rage**: nessun file di licenza nella cartella, da verificare. I file originali sono in `~/montaggio-strumenti/font/<nome>/` (`coolvetica`, `road_rage`, `deathrattle_bb`), installati in `~/Library/Fonts`. Davide ha già deciso (4 dic) di usare font «solo uso personale» sotto la sua responsabilità: non richiederlo a ogni video, ma citare queste due al primo uso pubblico.
 
 ## Dopo il lavoro
 Gusti nuovi (colore, font, quante parole rosse) → `memoria/wiki/stile-montaggio-reel.md` (con data) + riga in `memoria/wiki/log.md`; cambia i valori nel config, non qui.
