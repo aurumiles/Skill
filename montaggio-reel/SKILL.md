@@ -52,6 +52,7 @@ Si aggiungono ai prompt di GabrySolution, che restano intatti. Metodo completo: 
 Se una regola di Cannas contrasta con la scheda di stile (per esempio il leggero rimbalzo in entrata), vince la scheda di stile.
 
 ## Trappole già incontrate (non rifarle)
+- **Consonanti finali tagliate** (T, P, K: «sport» diventava «spor»): lo scatto arriva dopo un piccolo silenzio e il taglio sul volume lo butta via. Su ogni pezzo che finisce con quelle lettere guarda l'onda sopra 1500 Hz per 0,3 s dopo il taglio e tieni lo scatto; se è debole, alza il volume solo lì. Whisper scrive la parola intera anche quando è tagliata: non basta come controllo.
 - `ffmpeg` standard non ha i filtri `ass`, `zscale`, `tonemap`, `arnndn`: usa `ffmpeg-full`. L'opzione per i grafi da file è `-/filter_complex file`, non `-filter_complex_script`.
 - Con `-ss` prima di `-i` il filtro `subtitles` sbaglia i tempi: cerca dopo l'input.
 - Inserti e grafiche: pts esatti con `setpts=(N+sf)/(30*TB)`, `tpad` e `trim=end_frame`. **Verifica sempre fotogramma per fotogramma** con `psnr` verso il file precedente (l'indice `n` di `psnr` parte da 1). Le sequenze PNG con trasparenza vanno prima convertite in `.mov` (`-c:v png -pix_fmt rgba`): lette direttamente perdevano fotogrammi.
