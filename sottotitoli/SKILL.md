@@ -10,10 +10,13 @@ description: SOTTOTITOLI DEI REEL A SCELTA — Mette i sottotitoli a un video di
 | **tre-voci** | frasi calme bianche; sulle parole chiave si alternano corsivo giallo, maiuscolo bianco, maiuscolo giallo | `stili/tre-voci/` |
 | **bagliore** | riga bianca + parola chiave rossa con luce che passa | `stili/bagliore/STILE.md` |
 
+**Ogni stile di sottotitoli che facciamo ha un nome** (Davide, 31 dic 2026): se ne nasce uno nuovo, proponi un nome, chiediglielo e aggiungilo alla tabella. **A ogni montaggio si chiede quale usare**, anche se l'ultima volta è piaciuto.
+
 Se Davide non nomina lo stile, chiediglielo (una domanda, con questa tabella). I gusti generali stanno in `memoria/wiki/stile-montaggio-reel.md`.
 
 ## tre-voci (approvato il 29 dic 2026; reference Pinterest 987203180840955921)
-- Frasi calme: Coolvetica bianco, una riga, in basso (base 1975 su 1440×2560).
+- Frasi calme: Coolvetica bianco, una riga, base 1975 su 1440×2560, poi tutto il blocco sale di 90 px verso il viso.
+- **Altezza (31 dic 2026, «mi piacciono molto»)**: `carica(..., alza=90)` è il valore di partenza; `alza=0` è la posizione vecchia. Oltre 90 alcune righe coprono la barba. Controlla che la bocca resti libera.
 - Parole chiave, circa una frase su tre, **tre voci mescolate**: `corsivo` (Instrument Serif Italic ingrossato, giallo #FFE22E, bagliore, riga piccola bianca sopra), `maiuscolo` (NEXT ART Light sopra + Heavy bianco), `giallo` (uguale, Heavy giallo con bagliore).
 - **Mai lo stesso stile su due parole chiave di fila** (Davide: non a blocchi). Il codice avvisa se succede.
 - Nel maiuscolo le due righe stanno quasi attaccate (`GAP=10`); la riga sottile si disegna sopra il bagliore.

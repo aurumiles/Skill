@@ -14,11 +14,12 @@ COOL=D+'coolvetica/Coolvetica Rg.otf'; LIGHT=D+'next_art/NEXT ART_Light.otf'; HE
 WHITE=(255,255,255); Y=(255,226,46); GL=(255,196,0)
 GAP=10   # spazio riga sottile -> maiuscole pesanti (su 1440)
 W,H,K,HDR=2160,3840,1.5,True
+ALZA=90   # quanto il blocco sale verso il viso (px su 1440x2560), approvato il 31 dic 2026
 F=[]; CACHE={}
 
-def carica(percorso,w=2160,h=3840,hdr=True):
-    global W,H,K,HDR,F
-    W,H,K,HDR=w,h,w/1440,hdr
+def carica(percorso,w=2160,h=3840,hdr=True,alza=90):
+    global W,H,K,HDR,F,ALZA
+    W,H,K,HDR,ALZA=w,h,w/1440,hdr,alza
     F=json.load(open(percorso))['frasi']; CACHE.clear()
     chiave=[f for f in F if f['stile']!='calma']
     for p,q in zip(chiave,chiave[1:]):
@@ -39,7 +40,7 @@ def fit(t,path,maxw,size,**k):
     if r[0].width>maxw*K: r=text(t,path,size*maxw*K/r[0].width,**k)
     return r
 def layer(mask,x,y,col,glow=None):
-    full=Image.new('L',(W,H),0); full.paste(mask,(x,y))
+    full=Image.new('L',(W,H),0); full.paste(mask,(x,y-px(ALZA)))
     out=Image.new('RGBA',(W,H),(0,0,0,0))
     def lay(m,c,op):
         im=Image.new('RGBA',(W,H),c+(0,)); im.putalpha(m.point(lambda v:int(min(255,v*op)))); out.alpha_composite(im)

@@ -1,11 +1,29 @@
 ---
 name: montaggio-reel
-description: MONTAGGIO REEL — Monta un reel di @aurumiles dal girato col telefono al file finale (tagli, zoom sul viso, sottotitoli nello stile scelto (skill `sottotitoli`), B-roll da Pexels, grafiche animate, effetti sonori, mix) nello stile di Davide. Usala quando Davide dice «monta questo reel», «usa il prompt di montaggio del corso» o mette un video nella cartella `Video e editing`. I gusti stanno in `memoria/wiki/stile-montaggio-reel.md`: leggili sempre prima, non stanno qui.
+description: MONTAGGIO REEL — Monta un reel di @aurumiles dal girato col telefono al file finale (tagli, zoom sul viso, sottotitoli nello stile scelto (skill `sottotitoli`), B-roll da Pexels, grafiche animate, effetti sonori, mix) nello stile di Davide. Usala quando Davide dice «monta questo reel», «usa il prompt di montaggio del corso», chiede di montare un video o una clip, o mette un video nella cartella `Video e editing`. I gusti stanno in `memoria/wiki/stile-montaggio-reel.md`: leggili sempre prima, non stanno qui.
 ---
 
 # Montaggio reel
 
 Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, cosa gli piace e cosa no) stanno in `memoria/wiki/stile-montaggio-reel.md` e cambiano nel tempo: leggili ogni volta, non copiarli qui.
+
+## Domande all'inizio, a ogni montaggio (Davide, 31 dic 2026)
+Prima di lavorare chiedi sempre, anche se la risposta sembra ovvia:
+1. **Per chi è il video** e dove lo usa.
+2. **Quali sottotitoli** vuole: elenca per nome gli stili salvati (tabella nella skill `sottotitoli`).
+3. **Se vuole il metodo di prova** (sotto) per le grafiche e le scene con più scelte.
+
+## Metodo di prova (Davide, 31 dic 2026: «voglio vedere più scelte, ragionare e capire cosa è meglio fare»)
+Sostituisce, per chi lo sceglie, il «una grafica alla volta, si costruisce solo quella scelta» più sotto.
+1. Proponi dove vanno le grafiche (momento, frase, idea), poi per **ogni punto tre proposte A, B, C davvero diverse**: per esempio una sulla persona (dietro la testa o sopra), una che la divide o la affianca, una a tutto schermo.
+2. Le proposte sono **clip vere da guardare**, non descrizioni: pochi secondi ciascuna, sul suo video, con voce e sottotitoli, 1080×1920 a 30 fps, codice in basso a sinistra (1A, 1B…). In `grafiche-prove/`, più un unico video `tutte-le-N-prove.mp4`.
+3. Consegna con una tabella A/B/C, **quale sceglieresti e perché** (cosa si capisce meglio, se perde il viso, quanto pesa), e le cose da controllare: affermazioni scritte sullo schermo che lui non ha detto o non sono vere, qualità del materiale.
+4. Lui sceglie per punto (anche con correzioni); **solo le scelte** si rifanno alla qualità piena e si montano.
+
+Trappole del metodo: la testa cambia altezza da un tratto all'altro (guarda i fotogrammi: parole e numeri dietro la testa possono sparire, allora vanno davanti); dove la grafica dice già le parole, i sottotitoli si spengono; lo screenshot di Chrome a volte si blocca su un fotogramma (limite di tempo e ripresa da quel fotogramma). Ultimo modello: `~/montaggio-strumenti/modelli/261230_talento-prove/`.
+
+## Schermo diviso (31 dic 2026)
+**Va molto di moda ora** (detto da Davide). Lui che parla sopra, la clip sotto, riga gialla in mezzo, sottotitoli sulla giuntura. Provato come 3B sul reel del talento: non scelto, ma **da riproporre** nei prossimi video.
 
 ## Prima di cominciare
 1. Leggi `memoria/wiki/stile-montaggio-reel.md` (i gusti, con date) e le «Aperto» in fondo a ogni sezione: sono domande da fare.
@@ -27,7 +45,7 @@ Questa skill è il **metodo**. I **gusti** di Davide (colori, font, posizioni, c
 
 ## Grafiche e revisioni (tre regole dal metodo di Lorenzo Cannas, ok di Davide il 2 dic 2026)
 Si aggiungono ai prompt di GabrySolution, che restano intatti. Metodo completo: `prompt/video-animato-da-voce.md`.
-1. **Tre proposte per ogni grafica, A, B e C** (al posto della singola idea del punto B1). Per ognuna: cosa si vede, cosa si muove, su quale parola succede, come entra e come esce. Una grafica alla volta, e si costruisce solo quella scelta. Le tre devono essere davvero diverse.
+1. **Tre proposte per ogni grafica, A, B e C** (al posto della singola idea del punto B1; con il metodo di prova qui sopra si vedono tutte e tre in video). Per ognuna: cosa si vede, cosa si muove, su quale parola succede, come entra e come esce. Una grafica alla volta, e si costruisce solo quella scelta. Le tre devono essere davvero diverse.
 2. **Una sola cosa da leggere per volta.** In ogni istante c'è un elemento principale; il resto sta dietro (più piccolo, più tenue, o entra dopo). Si controlla sui fotogrammi.
 3. **Revisioni: cosa si vede + come si chiama + quanto + perché.** Davide può dire la nota come gli viene: la traduci tu in questa forma (sincronizzazione, entrate sfalsate, easing, sosta, zona sicura, match cut), con la misura in fotogrammi, e la applichi. Più note insieme si fanno tutte, elencate una per riga.
 
